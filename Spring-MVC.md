@@ -1,1 +1,1 @@
-Welcome to the SpringLearning wiki!
+https://dzone.com/tutorials/java/spring/spring-mvc-tutorial-1.html
